@@ -1,0 +1,46 @@
+
+```{r child = '_poem_r_code.Rmd'}
+```
+<br>
+
+## Stupa Gnomon
+
+<br>Withheld until publication.
+
+<!-- I mark the wheel of Dharma as I walk\ -->
+<!-- and keep the Noble Path within my sight.\ -->
+<!-- I always move around the stupa clockwise,\ -->
+<!-- keep the Buddha on respectful right.\ -->
+<!-- But right is only right because it’s common,\ -->
+<!-- left is sinister because it’s rare,\ -->
+<!-- and shadows rotate clockwise ‘round the gnomon\ -->
+<!-- only in the northern hemisphere.\ -->
+<!-- Reality is this: the Earth rotates\ -->
+<!-- toward east and east, no matter where one stands,\ -->
+<!-- and shadows mark the hours getting late\ -->
+<!-- with solar light eclipsed by either hand.\ -->
+<!-- I try the righteous path, yet feel bereft\ -->
+<!-- of all I leave behind me, all that’s left.\ -->
+
+
+`r end_poem_mark`
+
+<small>
+
+`r qrc_png( 
+qrc_url = "https://johnkruschke.com/poem_stupa_gnomon.html",
+journal_url = "https://www.chautauquajournal.com/poetry", 
+journal_name = "*Chautauqua Journal*", 
+publication_info = "Accepted 18 November 2026, publication expected April 2027.")`
+
+*Notes:* This (Shakespearean) sonnet was inspired by my visits to the `r link_new_tab(url = "https://tmbcc.org/", display_text = "Tibetan Mongolian Buddhist Cultural Center")` in Bloomington, Indiana. 
+In line 12, the word "either" should be pronounced with a long *ee* sound so it alliterates with "eclipsed" (even though I usually pronounce it with a long *i* sound, as in "eye"). 
+In line 6, a previous version had the last word as "weird" (instead of "rare") because "weird" better captures what I meant and better rhymes with "hemisphere," but a friend suggested that "weird" felt awkward and forced, so I came up with "rare" instead.
+
+<!-- <p> -->
+<!-- <audio controls src="poem_stupa_gnomon.mp3" type="audio/mp3"></audio> -->
+
+<p>
+`r next_link("poem_stupa_gnomon.html")`
+
+</small>

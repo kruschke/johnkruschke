@@ -959,5 +959,26 @@ in your path of totality.
 
 #---------------------------------------------------------------
 r"(
+Stupa Gnomon
+
+I mark the wheel of Dharma as I walk
+and keep the Noble Path within my sight.
+I always move around the stupa clockwise, 
+keep the Buddha on respectful right.
+But right is only right because it’s common, 
+left is sinister because it’s rare,
+and shadows rotate clockwise ‘round the gnomon 
+only in the northern hemisphere.
+Reality is this: the Earth rotates
+toward east and east, no matter where one stands,
+and shadows mark the hours getting late
+with solar light eclipsed by either hand.
+I try the righteous path, yet feel bereft
+of all I leave behind me, all that’s left
+
+)" |> word_syl_count()
+
+#---------------------------------------------------------------
+r"(
 text here
 )" |> word_syl_count()
