@@ -48,7 +48,7 @@
 qrc_url = "https://johnkruschke.com/poem_eclipse_and_corona.html",
 journal_url = "https://www.pergolalit.com/about", 
 journal_name = "*Pergola Literary Magazine*", 
-publication_info = "Accepted 19 October 2026.")`
+publication_info = "Accepted 19 October 2026, to be published in February 2027.")`
 
 *Notes:* A total solar eclipse hides something central and reveals a surround, the corona. This poem describes four cases of eclipse and corona.
 
