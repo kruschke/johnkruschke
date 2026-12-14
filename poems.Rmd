@@ -3,6 +3,9 @@ title: "Poems"
 lang: en
 editor_options: 
   chunk_output_type: console
+output:
+  html_document:
+    css: poem-gallery.css
 ---
 
 ```{r child = '_poem_r_code.Rmd'}
@@ -10,14 +13,22 @@ editor_options:
 
 ### Some of my published poems {#sec-my_poems}
 
-Click on any poem title below to reveal the poem text, along with a link to the publication, some notes about the poem, and (for most) an audio recording. The poems are ordered by number of syllables. 
+Click on any poem tile below to reveal the poem text, along with a link to the publication, some notes about the poem, and (for most) an audio recording. The poems are ordered by number of syllables. After the tiles, this page continues. *I'm in the process of creating images for each tile; they will be gradually updated.*
+<br>
 
-*My favorite poem, for now, is* [Honor Among Sleeves](poem_honor_among.html).
+**My favorite poem, for now, is [Honor Among Sleeves](poem_honor_among.html).**
 
-`r paste0( 
-  "\n  * [", poem_info[2:(nrow(poem_info)-1),"title"], "]", 
-  "(", poem_info[2:(nrow(poem_info)-1),"file"], ")" )`
+```{r eval=FALSE, echo=FALSE}
+## Previous
+# `r paste0(
+#   "\n  * [", poem_info[2:(nrow(poem_info)-1),"title"], "]",
+#   "(", poem_info[2:(nrow(poem_info)-1),"file"], ")" )`
+```
 
+
+```{r poem-gallery, results='asis', echo=FALSE}
+cat(make_poem_tiles(poem_info))
+```
 
 A few songs:
 
