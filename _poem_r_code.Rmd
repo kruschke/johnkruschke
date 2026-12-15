@@ -39,11 +39,11 @@ poem_info <- rbind(
        excerpt = "[withheld until publication]" )
   , c( "The Wind || A Dream", "poem_the_wind", 
        211, 160, "15 Aug 2026", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_the_wind.png", 
        excerpt = "The wind blew fierce last night. || I dreamed of you." )
   , c( "Fish Ladder || Going Home", "poem_fish_ladder", 
        198, 132, "30 Jun 2026", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_fish_ladder.png", 
        excerpt = "You can try, but there is no going home." )
   , c( "A Way of Waving || Wavering Away", "poem_waving", 
        616, 378, "14 Apr 2026", 
@@ -67,7 +67,7 @@ poem_info <- rbind(
        excerpt = "I want to believe / the curtain blocking out the day / is like" )
   , c( "At the Window", "poem_at_the_window", 
        190, 141, "17 Feb 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_at_the_window.png", 
        excerpt = "I pray to the Invisible: / Please protect us / from blizzard and hail" )
   , c( "Bookmarks and Headstones", "poem_bookmarks", 
        184, 126, "05 Feb 2025", 
@@ -122,11 +122,11 @@ poem_info <- rbind(
        excerpt = "the carbon footprint / of butt sitting" )
   , c( "The Purpose of Time", "poem_the_purpose_of_time", 
        263, 186, "20 Feb 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_the_purpose_of_time.png", 
        excerpt = "Pushed from your mother’s womb plop into your / nursing home" )
   , c( "The Sun Shines Fluidly on Every House", "poem_the_sun_shines", 
        248, 175, "29 Nov 2024", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_the_sun_shines.png", 
        excerpt = "spilling over the sheep and cattle / in view of the cowboy brothers" )
   , c( "Under Their Sink", "poem_under_their_sink", 
        263, 168, "21 Jun 2025", 
