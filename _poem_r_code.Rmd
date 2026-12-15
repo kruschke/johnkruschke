@@ -12,7 +12,10 @@ editor_options:
 library(kableExtra)
 library(qrcode)
 
-## Construct poem-info data frame. Leave placeholders at top. Enter new poems next.
+
+#-----------------------------------------------------------------------------
+## Construct poem-info data frame. Leave placeholders at top. Enter new poems
+## after the two placeholders.
 poem_info <- rbind(
   ## Placeholder for first, WITH NAMES OF VARIABLES:
   c( title = "", file = "poems", 
@@ -139,6 +142,8 @@ poem_info <- rbind(
        excerpt = "Any time spent / Not making babies. / Or not making money." )
 )
 
+
+#-----------------------------------------------------------------------------
 ## Convert to data frame with appropriately typed columns:
 poem_info <- data.frame( poem_info )
 poem_info$file <- paste0( poem_info$file , ".html" )
@@ -156,6 +161,7 @@ poem_info <- poem_info[ order(poem_info$n_syl), ]
 ## being placeholder, both of which have "file" as 'poems.html'.
 
 
+#-----------------------------------------------------------------------------
 ## Function for creating next-poem links, as an html table that will be placed
 ## at bottom of each page:
 next_link <- function( this_poem_file ){ 
@@ -168,7 +174,13 @@ next_link <- function( this_poem_file ){
             poem_info$file[this_poem_idx-1] ,
             poem_info$file[nrow(poem_info)-1] ) # or "poems.html#sec-my_poems"
     ,")</td>
-    <td style='width:34%; text-align:center'>[Poem List &#8593;](poems.html#sec-my_poems)</td>
+    <td style='width:34%; text-align:center'>[Poem List &#8593;](",
+    paste0("poems.html#",
+           substr( poem_info$file[this_poem_idx], 
+                   1, nchar(poem_info$file[this_poem_idx]) - 5)
+           # "sec-my_poems"  
+    ), 
+    ")</td>
     <td style='width:33%; text-align:right'>[Next Poem &#8594;](",
     ifelse( this_poem_idx >= 2 & this_poem_idx < nrow(poem_info) - 1  ,
             poem_info$file[this_poem_idx+1] ,
@@ -179,12 +191,16 @@ next_link <- function( this_poem_file ){
   return( table_html )
 }
 
+
+#-----------------------------------------------------------------------------
 # Function for a link that opens in new tabl:
 link_new_tab <- function( url , display_text = url ){
   return( paste0( 
     '<a href="' , url , '" target="_blank">' , display_text , '</a>' ) )
 }
 
+
+#-----------------------------------------------------------------------------
 # Function for creating html with qrc image, journal name, and pub info:
 qrc_png <- function( qrc_url = "https://johnkruschke.com/poems.html" ,
                      journal_url = "https://johnkruschke.com/poems.html" , 
@@ -227,12 +243,15 @@ qrc_png <- function( qrc_url = "https://johnkruschke.com/poems.html" ,
     end_str ) )  # <br> etc.
 }
 
+
+#-----------------------------------------------------------------------------
 # Definition of marker at end of poem:
 end_poem_mark <- "<br><p>" 
 # end_poem_mark <- "<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#9753; &#10087; <p>"
 
 
-# Adapted from ChatGPT:
+#-----------------------------------------------------------------------------
+# Function for creating tiles. Adapted from ChatGPT:
 
 make_poem_tiles <- function(poem_info) {
   
@@ -240,13 +259,17 @@ make_poem_tiles <- function(poem_info) {
   
   tiles <- vapply(seq_len(nrow(poems)), function(i) {
     
+    id <- htmltools::htmlEscape( 
+      as.character( substr( poems[i,"file"], 
+                            1, nchar(poems[i,"file"]) - 5)), # remove ".html" from end
+      attribute = TRUE )
     title <- htmltools::htmlEscape(as.character(poems[i, "title"]))
     file_name <- htmltools::htmlEscape(as.character(poems[i, "file"]), attribute = TRUE)
     img_name <- htmltools::htmlEscape(as.character(poems[i, "img_file"]), attribute = TRUE)
     excerpt_text <- htmltools::htmlEscape(as.character(poems[i, "excerpt"]))
     
     paste0(
-      '<a class="poem-tile" href="', file_name, '">',
+      '<a id="', id, '" class="poem-tile" href="', file_name, '">',
       '<img src="', img_name, '" alt="">',
       '<div class="poem-content">',
       '<h3>', title, '</h3>',
