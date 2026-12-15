@@ -52,7 +52,7 @@ poem_info <- rbind(
        excerpt = "the sky in my backyard / was filled with familiar stars" )
   , c( "Hamster in Your Head", "poem_hamster", 
        127, 102, "30 Nov 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_hamster.png", 
        excerpt = "hold this poem / in the rain / its fur will get soaking wet" )
   , c( "Feather in the Path of a Mower", "poem_feather", 
        419, 313, "01 Apr 2026", 
@@ -96,7 +96,7 @@ poem_info <- rbind(
        excerpt = "like cherry blossom petals ... like fruit rot, upside down" )
   , c( "Looking East", "poem_looking_east", 
        84, 47, "07 Dec 2024", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_looking_east.png", 
        excerpt = "Looking east before sunrise I like to / see the slender crescent moon" ) 
   , c( "Magnifying Glass (haiku)", "poem_magnifying_glass", 
        25, 12, "25 Apr 2025", 
@@ -108,14 +108,14 @@ poem_info <- rbind(
        excerpt = "The poet steps up to the mic ... reaches deep inside / and pulls out..." )
   , c( "Selected Quatrains from DBDA2", "poem_selected_quatrains", 
        45, 40, "03 Nov 2014", 
-       img_file = "poem_oranges_placeholder.png", 
-       excerpt = "I’m hurtin’ from all these rejected proposals; / My feelings, like peelings, down garbage disposals." )
+       img_file = "poem_selected_quatrains.png", 
+       excerpt = "but on the outside the vines creep and twist / ’round all the parapets shrouded in mist" )
   , c( "Stratigraphy", "poem_stratigraphy", 136, 101, "17 Feb 2025", 
        img_file = "poem_oranges_placeholder.png", 
        excerpt = "*scree* *scree* gush and rain words" )
   , c( "The Power of Poetry for Climate Change", "poem_the_power_of_poetry", 
        88, 58, "01 Mar 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_the_power_of_poetry.png", 
        excerpt = "the carbon footprint / of butt sitting" )
   , c( "The Purpose of Time", "poem_the_purpose_of_time", 
        263, 186, "20 Feb 2025", 
@@ -135,7 +135,7 @@ poem_info <- rbind(
        excerpt = "Summer’s hot and summer’s humid: / Summer’s trifling, endless, stupid." )
   , c( "Any Time Spent", "poem_any_time", 
        106, 75, "17 Feb 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_any_time.png", 
        excerpt = "Any time spent / Not making babies. / Or not making money." )
 )
 
