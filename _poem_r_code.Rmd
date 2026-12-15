@@ -68,7 +68,7 @@ poem_info <- rbind(
        excerpt = "I pray to the Invisible: / Please protect us / from blizzard and hail" )
   , c( "Bookmarks and Headstones", "poem_bookmarks", 
        184, 126, "05 Feb 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_bookmarks.png", 
        excerpt = "Slower gazing reveals the multitude / all clasping slender markers" )
   , c( "Carbon Footprints of Unwanted Children", "poem_carbon_footprints", 
        295, 213, "17 Feb 2025", 
@@ -104,7 +104,7 @@ poem_info <- rbind(
        excerpt = "enlarges every detail" ) 
   , c( "Open Mic Night", "poem_open_mic", 
        177, 120, "01 Mar 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_open_mic.png", 
        excerpt = "The poet steps up to the mic ... reaches deep inside / and pulls out..." )
   , c( "Selected Quatrains from DBDA2", "poem_selected_quatrains", 
        45, 40, "03 Nov 2014", 
@@ -131,7 +131,7 @@ poem_info <- rbind(
        excerpt = "Underneath their kitchen sink, the shiny / red cylinder stands vigilant" )
   , c( "Were It Not for the Firefly", "poem_were_it_not", 
        186, 131, "01 Sep 2024", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_were_it_not.png", 
        excerpt = "Summer’s hot and summer’s humid: / Summer’s trifling, endless, stupid." )
   , c( "Any Time Spent", "poem_any_time", 
        106, 75, "17 Feb 2025", 
