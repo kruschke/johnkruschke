@@ -4,8 +4,8 @@
   grid-template-columns: repeat(
     auto-fit, minmax(200px, 1fr)
   );
-  gap: 20px;
-  margin: 20px 0;
+  gap: 15px;
+  margin: 15px 0;
 }
 
 /* Individual poem tile */
@@ -14,7 +14,7 @@
   flex-direction: column;
   overflow: hidden;
   border: 1px solid #ddd;
-  border-radius: 8px;
+  border-radius: 6px;
   color: inherit;
   text-decoration: none !important;
   background: #fff;
@@ -31,25 +31,25 @@
 /* Image */
 .poem-tile img {
   width: 100%;
-  aspect-ratio: 16 / 8; /* 16 / 9 */
+  aspect-ratio: 2 / 1;
   object-fit: cover;
   display: block;
 }
 
 /* Text portion */
 .poem-content {
-  padding: 15px;
+  padding: 12px;
 }
 
 .poem-content h3 {
   margin: 0 0 10px 0;
-  font-size: 1.0em;
+  font-size: 1.1em;
 }
 
 .poem-content p {
   margin: 0;
-  font-size: 0.8em;
+  font-size: 0.9em;
   font-style: italic;
-  line-height: 1.3;
+  line-height: 1.2;
   color: #666;
 }
