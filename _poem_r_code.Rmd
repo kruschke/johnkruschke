@@ -51,7 +51,7 @@ poem_info <- rbind(
        excerpt = "A snake slithers / across blacktop / then ungrips its skin" )
   , c( "Stars Fade || Spots Appear", "poem_stars_fade", 
        401, 264, "13 Feb 2026", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_stars_fade.png", 
        excerpt = "the sky in my backyard / was filled with familiar stars" )
   , c( "Hamster in Your Head", "poem_hamster", 
        127, 102, "30 Nov 2025", 
@@ -91,7 +91,7 @@ poem_info <- rbind(
        excerpt = "tornado-thousand poppy petals sublimating sky" )
   , c( "Honor Among Sleeves", "poem_honor_among", 
        365, 267, "15 Oct 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_honor_among.png", 
        excerpt = "All these sleeves are overwhelming. How can / a person choose" )
   , c( "In Retirement Sunlight Falls / Blackbirds Hang", "poem_in_retirement", 
        504, 319, "16 May 2025", 
