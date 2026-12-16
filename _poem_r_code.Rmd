@@ -47,7 +47,7 @@ poem_info <- rbind(
        excerpt = "You can try, but there is no going home." )
   , c( "A Way of Waving || Wavering Away", "poem_waving", 
        616, 378, "14 Apr 2026", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_waving.png", 
        excerpt = "A snake slithers / across blacktop / then ungrips its skin" )
   , c( "Stars Fade || Spots Appear", "poem_stars_fade", 
        401, 264, "13 Feb 2026", 
@@ -59,7 +59,7 @@ poem_info <- rbind(
        excerpt = "hold this poem / in the rain / its fur will get soaking wet" )
   , c( "Feather in the Path of a Mower", "poem_feather", 
        419, 313, "01 Apr 2026", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_feather.png", 
        excerpt = "Rain is coming this afternoon, so this morning / I am mowing" )
   , c( "A Late Afternoon Lying on My Back", "poem_a_late_afternoon", 
        176, 138, "13 Aug 2025", 
@@ -79,7 +79,7 @@ poem_info <- rbind(
        excerpt = "a spoonful of cereal and a half gallon of / fear" )
   , c( "Cruel Sestina", "poem_cruel_sestina", 
        455, 330, "01 Oct 2024", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_cruel_sestina.png", 
        excerpt = '"No rules in breakable heaven." Looking in your eyes, / no fools could break even.' )
   , c( "Cueva de las Manos", "poem_cueva_de_las_manos", 
        326, 216, "15 Sep 2025", 
@@ -87,7 +87,7 @@ poem_info <- rbind(
        excerpt = "Shadowy menageries of rabbits, / birds and bees, of urges and bad habits" )
   , c( "Golden State", "poem_golden_state", 
        525, 327, "19 Dec 2024", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_golden_state.png", 
        excerpt = "tornado-thousand poppy petals sublimating sky" )
   , c( "Honor Among Sleeves", "poem_honor_among", 
        365, 267, "15 Oct 2025", 
@@ -95,7 +95,7 @@ poem_info <- rbind(
        excerpt = "All these sleeves are overwhelming. How can / a person choose" )
   , c( "In Retirement Sunlight Falls / Blackbirds Hang", "poem_in_retirement", 
        504, 319, "16 May 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_in_retirement.png", 
        excerpt = "like cherry blossom petals ... like fruit rot, upside down" )
   , c( "Looking East", "poem_looking_east", 
        84, 47, "07 Dec 2024", 
