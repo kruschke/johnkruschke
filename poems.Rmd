@@ -14,7 +14,7 @@ output:
 ### Some of my published poems {#sec-my_poems}
 
 Click on any poem tile below to reveal the poem text, along with a link to the publication, some notes about the poem, and (for most) an audio recording. The poems are ordered by number of syllables. After the tiles, this page continues. 
-<br><small>(I'm in the process of creating images for each tile; they will be gradually updated. I use ChatGPT to create an image for the tile after a poem is finished. I did *not* use AI for writing any of these poems.)</small>
+<br><small>(I've used ChatGPT to create an image for a poem's tile after the poem is finished. I did *not* use AI for writing any of these poems.)</small>
 <br>
 
 **My favorite poem, for now, is [Honor Among Sleeves](poem_honor_among.html).**
