@@ -75,7 +75,7 @@ poem_info <- rbind(
        excerpt = "Slower gazing reveals the multitude / all clasping slender markers" )
   , c( "Carbon Footprints of Unwanted Children", "poem_carbon_footprints", 
        295, 213, "17 Feb 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_carbon_footprints.png", 
        excerpt = "a spoonful of cereal and a half gallon of / fear" )
   , c( "Cruel Sestina", "poem_cruel_sestina", 
        455, 330, "01 Oct 2024", 
@@ -83,7 +83,7 @@ poem_info <- rbind(
        excerpt = '"No rules in breakable heaven." Looking in your eyes, / no fools could break even.' )
   , c( "Cueva de las Manos", "poem_cueva_de_las_manos", 
        326, 216, "15 Sep 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_cueva_de_las_manos.png", 
        excerpt = "Shadowy menageries of rabbits, / birds and bees, of urges and bad habits" )
   , c( "Golden State", "poem_golden_state", 
        525, 327, "19 Dec 2024", 
@@ -130,7 +130,7 @@ poem_info <- rbind(
        excerpt = "spilling over the sheep and cattle / in view of the cowboy brothers" )
   , c( "Under Their Sink", "poem_under_their_sink", 
        263, 168, "21 Jun 2025", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_under_their_sink.png", 
        excerpt = "Underneath their kitchen sink, the shiny / red cylinder stands vigilant" )
   , c( "Were It Not for the Firefly", "poem_were_it_not", 
        186, 131, "01 Sep 2024", 
