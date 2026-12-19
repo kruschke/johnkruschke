@@ -7,6 +7,7 @@ lang: en
 
 <img src="DBDA3_cover_front.png" alt="Book Front Cover" style="width:250px !important;">
 
+<p>
 <img src="DBDA3_cover_back.png" alt="Book Back Cover" style="width:250px !important;">
 
 <!-- <a href="https://sites.google.com/site/doingbayesiandataanalysis/" target="_blank"> -->
@@ -14,7 +15,7 @@ lang: en
 <!-- </a> -->
 
 
-### <a href="https://sites.google.com/site/doingbayesiandataanalysis/" target="_blank">Book Info and Software</a> 
+### <a href="https://sites.google.com/site/doingbayesiandataanalysis/" target="_blank">2nd Ed. Info and Software</a> 
 
 ### <a href="http://doingbayesiandataanalysis.blogspot.com/" target="_blank">The Blog</a> 
 

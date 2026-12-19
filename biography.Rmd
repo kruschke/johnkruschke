@@ -3,7 +3,7 @@ title: "Biography"
 lang: en
 ---
 
-<i>Below</i> are <b>two biographical sketches</b> for the 2018 <a href="https://news.iu.edu/stories/2018/03/iub/inside/19-bloomington-announces-sonneborn-provost-professors.html" target="_blank">Provost Professor</a> induction ceremony. The first sketch is the one Kruschke wrote and submitted, and the second sketch is the one they subsequently wrote and published.
+<i>Below</i> are <b>two biographical sketches</b> for the 2018 (yes, this is old, but still fun) <a href="https://news.iu.edu/stories/2018/03/iub/inside/19-bloomington-announces-sonneborn-provost-professors.html" target="_blank">Provost Professor</a> induction ceremony. The first sketch is the one Kruschke wrote and submitted, and the second sketch is the one they subsequently wrote and published.
 
 <img src="provostFlames.png" alt="flames icon" style="width:50px !important;">
 <b>The sketch Kruschke wrote and submitted when they requested:</b>

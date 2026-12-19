@@ -5,30 +5,26 @@ navbar:
   title: "John K. Kruschke"
   href: index.html
   left:
+  - text: "3rd Edition DBDA"
+    href: DBDA.html
+  - text: "Poems"
+    href: poems.html
   - text: "Publications"
     href: pubs.html
-  - text: "Bayesian"
-    menu:
-    - text: "Book"
-      href: DBDA.html
-    - text: "BARG"
-      href: BARG.html
-    - text: "App"
-      href: bayesAndFreqApp.html
   - text: "More"
     menu:
-    - text: "Courses Etc."
-      href: teach.html
-    - text: "Students"
-      href: students.html
-    - text: "Poems"
-      href: poems.html
+    - text: "App: Bayes & Freq"
+      href: bayesAndFreqApp.html
     - text: "Art Critic"
       href: artcritic.html
     - text: "Biography"
       href: biography.html
     - text: "Contact"
       href: contact.html
+    - text: "Courses Etc."
+      href: teach.html
+    - text: "Students"
+      href: students.html
 output:
   html_document:
     theme: flatly

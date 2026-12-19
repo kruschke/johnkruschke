@@ -3,7 +3,11 @@ title: "Students"
 lang: en
 ---
 
-Here is a list of some of the students or post-docs with whom I have published. At the end is a brief appreciation of my own graduate-school mentor. (My apologies for not keeping the biographical information updated often enough.)
+Here is a list of some of the students or post-docs with whom I have published. 
+My apologies for not keeping the biographical information updated.
+At the end is a brief appreciation of my own graduate-school mentor.
+
+*I retired in June 2022 and am not taking on new students.*
 
 <hr> <!-- ----------------------------------------------- -->
 
