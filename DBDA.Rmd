@@ -5,10 +5,19 @@ lang: en
 
 ### <b><i>Third (3rd) Edition available May 1, 2027</i></b>
 
-<img src="DBDA3_cover_front.png" alt="Book Front Cover" style="width:250px !important;">
+```{=html}
+<div class="image-grid">
 
-<p>
-<img src="DBDA3_cover_back.png" alt="Book Back Cover" style="width:250px !important;">
+  <div class="image-item">
+    <img src="DBDA3_cover_front.png" alt="Book Front Cover">
+  </div>
+
+  <div class="image-item">
+    <img src="DBDA3_cover_back.png" alt="Book Back Cover">
+  </div>
+
+</div>
+```
 
 <!-- <a href="https://sites.google.com/site/doingbayesiandataanalysis/" target="_blank"> -->
 <!-- <img src="DBDA2Ecover.png" alt="Book Cover" style="width:250px !important; border: 1px solid DeepSkyBlue;"> -->
