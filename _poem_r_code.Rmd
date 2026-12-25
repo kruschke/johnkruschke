@@ -20,125 +20,125 @@ poem_info <- rbind(
   ## Placeholder for first, WITH NAMES OF VARIABLES:
   c( title = "", file = "poems", 
      n_syl = 0, n_word = 0, pub_date = "01 Jan 1900", 
-     img_file = "poem_oranges_placeholder.png", 
+     img_file = "poem_oranges_placeholder.webp", 
      excerpt = "excerpt excerpt except / excerpt excerpt except." )
   ## Placeholder for last:
   , c( "", "poems", 
        100000, 100000, "31 Dec 2500", 
-       img_file = "poem_oranges_placeholder.png", 
+       img_file = "poem_oranges_placeholder.webp", 
        excerpt = "excerpt excerpt except / excerpt excerpt except." ) 
   ## ----------------------------------------------------------------------
   ## Actual, new poems next:
   , c( "Stupa Gnomon", "poem_stupa_gnomon", 
        144, 104, "18 Nov 2026", 
-       img_file = "poem_withheld.png", 
+       img_file = "poem_withheld.webp", 
        excerpt = "[withheld until publication]" )
   , c( "Eclipse and Corona", "poem_eclipse_and_corona", 
        267, 181, "19 Oct 2026", 
-       img_file = "poem_withheld.png", 
+       img_file = "poem_withheld.webp", 
        excerpt = "[withheld until publication]" )
   , c( "The Wind || A Dream", "poem_the_wind", 
        211, 160, "15 Aug 2026", 
-       img_file = "poem_the_wind.png", 
+       img_file = "poem_the_wind.webp", 
        excerpt = "The wind blew fierce last night. || I dreamed of you." )
   , c( "Fish Ladder || Going Home", "poem_fish_ladder", 
        198, 132, "30 Jun 2026", 
-       img_file = "poem_fish_ladder.png", 
+       img_file = "poem_fish_ladder.webp", 
        excerpt = "You can try, but there is no going home." )
   , c( "A Way of Waving || Wavering Away", "poem_waving", 
        616, 378, "14 Apr 2026", 
-       img_file = "poem_waving.png", 
+       img_file = "poem_waving.webp", 
        excerpt = "A snake slithers / across blacktop / then ungrips its skin" )
   , c( "Stars Fade || Spots Appear", "poem_stars_fade", 
        401, 264, "13 Feb 2026", 
-       img_file = "poem_stars_fade.png", 
+       img_file = "poem_stars_fade.webp", 
        excerpt = "the sky in my backyard / was filled with familiar stars" )
   , c( "Hamster in Your Head", "poem_hamster", 
        127, 102, "30 Nov 2025", 
-       img_file = "poem_hamster.png", 
+       img_file = "poem_hamster.webp", 
        excerpt = "hold this poem / in the rain / its fur will get soaking wet" )
   , c( "Feather in the Path of a Mower", "poem_feather", 
        419, 313, "01 Apr 2026", 
-       img_file = "poem_feather.png", 
+       img_file = "poem_feather.webp", 
        excerpt = "Rain is coming this afternoon, so this morning / I am mowing" )
   , c( "A Late Afternoon Lying on My Back", "poem_a_late_afternoon", 
        176, 138, "13 Aug 2025", 
-       img_file = "poem_a_late_afternoon.png", 
+       img_file = "poem_a_late_afternoon.webp", 
        excerpt = "I want to believe / the curtain blocking out the day / is like" )
   , c( "At the Window", "poem_at_the_window", 
        190, 141, "17 Feb 2025", 
-       img_file = "poem_at_the_window.png", 
+       img_file = "poem_at_the_window.webp", 
        excerpt = "I pray to the Invisible: / Please protect us / from blizzard and hail" )
   , c( "Bookmarks and Headstones", "poem_bookmarks", 
        184, 126, "05 Feb 2025", 
-       img_file = "poem_bookmarks.png", 
+       img_file = "poem_bookmarks.webp", 
        excerpt = "Slower gazing reveals the multitude / all clasping slender markers" )
   , c( "Carbon Footprints of Unwanted Children", "poem_carbon_footprints", 
        295, 213, "17 Feb 2025", 
-       img_file = "poem_carbon_footprints.png", 
+       img_file = "poem_carbon_footprints.webp", 
        excerpt = "a spoonful of cereal and a half gallon of / fear" )
   , c( "Cruel Sestina", "poem_cruel_sestina", 
        455, 330, "01 Oct 2024", 
-       img_file = "poem_cruel_sestina.png", 
+       img_file = "poem_cruel_sestina.webp", 
        excerpt = '"No rules in breakable heaven." Looking in your eyes, / no fools could break even.' )
   , c( "Cueva de las Manos", "poem_cueva_de_las_manos", 
        326, 216, "15 Sep 2025", 
-       img_file = "poem_cueva_de_las_manos.png", 
+       img_file = "poem_cueva_de_las_manos.webp", 
        excerpt = "Shadowy menageries of rabbits, / birds and bees, of urges and bad habits" )
   , c( "Golden State", "poem_golden_state", 
        525, 327, "19 Dec 2024", 
-       img_file = "poem_golden_state.png", 
+       img_file = "poem_golden_state.webp", 
        excerpt = "tornado-thousand poppy petals sublimating sky" )
   , c( "Honor Among Sleeves", "poem_honor_among", 
        365, 267, "15 Oct 2025", 
-       img_file = "poem_honor_among.png", 
+       img_file = "poem_honor_among.webp", 
        excerpt = "All these sleeves are overwhelming. How can / a person choose" )
   , c( "In Retirement Sunlight Falls / Blackbirds Hang", "poem_in_retirement", 
        504, 319, "16 May 2025", 
-       img_file = "poem_in_retirement.png", 
+       img_file = "poem_in_retirement.webp", 
        excerpt = "like cherry blossom petals ... like fruit rot, upside down" )
   , c( "Looking East", "poem_looking_east", 
        84, 47, "07 Dec 2024", 
-       img_file = "poem_looking_east.png", 
+       img_file = "poem_looking_east.webp", 
        excerpt = "Looking east before sunrise I like to / see the slender crescent moon" ) 
   , c( "Magnifying Glass (haiku)", "poem_magnifying_glass", 
        25, 12, "25 Apr 2025", 
-       img_file = "poem_magnifying_glass.png", 
+       img_file = "poem_magnifying_glass.webp", 
        excerpt = "enlarges every detail" ) 
   , c( "Open Mic Night", "poem_open_mic", 
        177, 120, "01 Mar 2025", 
-       img_file = "poem_open_mic.png", 
+       img_file = "poem_open_mic.webp", 
        excerpt = "The poet steps up to the mic ... reaches deep inside / and pulls out..." )
   , c( "Selected Quatrains from DBDA2", "poem_selected_quatrains", 
        45, 40, "03 Nov 2014", 
-       img_file = "poem_selected_quatrains.png", 
+       img_file = "poem_selected_quatrains.webp", 
        excerpt = "but on the outside the vines creep and twist / ’round all the parapets shrouded in mist" )
   , c( "Stratigraphy", "poem_stratigraphy", 136, 101, "17 Feb 2025", 
-       img_file = "poem_stratigraphy.png", 
+       img_file = "poem_stratigraphy.webp", 
        excerpt = "*scree* *scree* gush and rain words" )
   , c( "The Power of Poetry for Climate Change", "poem_the_power_of_poetry", 
        88, 58, "01 Mar 2025", 
-       img_file = "poem_the_power_of_poetry.png", 
+       img_file = "poem_the_power_of_poetry.webp", 
        excerpt = "the carbon footprint / of butt sitting" )
   , c( "The Purpose of Time", "poem_the_purpose_of_time", 
        263, 186, "20 Feb 2025", 
-       img_file = "poem_the_purpose_of_time.png", 
+       img_file = "poem_the_purpose_of_time.webp", 
        excerpt = "Pushed from your mother’s womb plop into your / nursing home" )
   , c( "The Sun Shines Fluidly on Every House", "poem_the_sun_shines", 
        248, 175, "29 Nov 2024", 
-       img_file = "poem_the_sun_shines.png", 
+       img_file = "poem_the_sun_shines.webp", 
        excerpt = "spilling over the sheep and cattle / in view of the cowboy brothers" )
   , c( "Under Their Sink", "poem_under_their_sink", 
        263, 168, "21 Jun 2025", 
-       img_file = "poem_under_their_sink.png", 
+       img_file = "poem_under_their_sink.webp", 
        excerpt = "Underneath their kitchen sink, the shiny / red cylinder stands vigilant" )
   , c( "Were It Not for the Firefly", "poem_were_it_not", 
        186, 131, "01 Sep 2024", 
-       img_file = "poem_were_it_not.png", 
+       img_file = "poem_were_it_not.webp", 
        excerpt = "Summer’s hot and summer’s humid: / Summer’s trifling, endless, stupid." )
   , c( "Any Time Spent", "poem_any_time", 
        106, 75, "17 Feb 2025", 
-       img_file = "poem_any_time.png", 
+       img_file = "poem_any_time.webp", 
        excerpt = "Any time spent / Not making babies. / Or not making money." )
 )
 
