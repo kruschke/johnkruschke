@@ -11,12 +11,13 @@ output:
 ```{r child = '_poem_r_code.Rmd'}
 ```
 
-### Some of my published poems {#sec-my_poems}
+### Published poems {#sec-my_poems}
 
 Click on any poem tile below to reveal the poem text, along with a link to the publication, some notes about the poem, and (for most) an audio recording. The poems are ordered by number of syllables. After the tiles, this page continues. 
 <br><small>(I've used ChatGPT to create an image for a poem's tile after the poem is finished. I did *not* use AI for writing any of these poems.)</small>
 <br>
 
+Where to start? 
 **[Honor Among Sleeves](poem_honor_among.html)** is my favorite poem, for now. 
 **[Feather in the Path of a Mower](poem_feather.html)** was nominated for *Best of the Net*. 
 
@@ -37,7 +38,8 @@ Click on any poem tile below to reveal the poem text, along with a link to the p
 cat(make_poem_tiles(poem_info))
 ```
 
-A few songs:
+
+A few **songs**:
 
   * [The Future Comes Last](song_future_comes_last.html)
   * [Love is an Illusion](song_love_is_an_illusion.html)
@@ -45,9 +47,9 @@ A few songs:
 
 <hr>
 
-An `r link_new_tab( "https://www.idsnews.com/article/2025/08/conversation-with-retired-indiana-university-professor-turned-poet-john-kruschke" , display_text = "interview with the Indiana Daily Student" )`
+Link to an `r link_new_tab( "https://www.idsnews.com/article/2025/08/conversation-with-retired-indiana-university-professor-turned-poet-john-kruschke" , display_text = "**interview**" )` with the Indiana Daily Student newspaper.
 
-A view from the microphone, as a featured reader at Last Sunday Poetry, Writers Guild at Bloomington, August 31, 2025: 
+Below, a view from the microphone, as a featured reader at Last Sunday Poetry, Writers Guild at Bloomington, August 31, 2025, in Morgenstern's Bookstore. 
 <img src="Last_Sunday_Poetry_Aug_31_2025.jpg" alt="Image of audience at Last Sunday Poetry reading." style="width:100%;height:auto;"> 
 
 ### A few of my favorite poems by others {#sec-poems_by_others}
