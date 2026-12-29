@@ -1,0 +1,63 @@
+
+```{r child = '_poem_r_code.Rmd'}
+```
+<br>
+
+## Painterly Eye
+
+<br>Withheld until publication.
+
+<!-- Saccade across\ -->
+<!-- a photograph:\ -->
+<!-- pixels speckle\ -->
+<!-- dark or darker,\ -->
+<!-- just the dust of flux\ -->
+<!-- and entropy, but\ -->
+<!-- this vignette of rose\ -->
+<!-- is so voluptuous,\ -->
+<!-- all corolla of caress,\ -->
+<!-- allusion to aroma...\ -->
+
+<!-- even if I were to try\ -->
+<!-- to see through a painterly eye\ -->
+<!-- the ashen grains of grays,\ -->
+<!-- my desire views the smooth\ -->
+<!-- of incarnated rose.\ -->
+
+<!-- Again the camera clicks,\ -->
+<!-- the shutter headshots\ -->
+<!-- a child’s face\ -->
+<!-- with highlights\ -->
+<!-- on their rose-bud nose,\ -->
+<!-- their peach-blossom cheeks,\ -->
+<!-- their petalled eyelids\ -->
+<!-- closed forever, forehead\ -->
+<!-- lacerated, desecrated,\ -->
+<!-- massacred by war...\ -->
+
+<!-- I desperately try\ -->
+<!-- to look with a painterly eye,\ -->
+<!-- please give me the sight,\ -->
+<!-- between the marks of dark,\ -->
+<!-- to see the dots of light.\ -->
+
+`r end_poem_mark`
+
+<small>
+
+`r qrc_png( 
+qrc_url = "https://johnkruschke.com/poem_painterly_eye.html",
+journal_url = "https://inkhornreview.com/", 
+journal_name = "*Inkhorn Review*", 
+publication_info = "Accepted 24 December 2026, publication expected 01 March 2027.")`
+
+*Notes:* Although the words' meanings emphasize visual images, the words' sounds are carefully composed to emphasize alliterations, assonances, consonances, and rhymes.
+(I learned the poem's first word, "saccade," in undergraduate classes on perceptual psychology, a field I went on to study as a graduate student. The word has been part of my regular vocabulary for nearly 50 years. I love that the words "saccade" and "across" share so many phonemes in permuted order, as if the words were meant to be together.)
+
+<!-- <p> -->
+<!-- <audio controls src="poem_painterly_eye.mp3" type="audio/mp3"></audio> -->
+
+<p>
+`r next_link("poem_painterly_eye.html")`
+
+</small>

@@ -29,6 +29,10 @@ poem_info <- rbind(
        excerpt = "excerpt excerpt except / excerpt excerpt except." ) 
   ## ----------------------------------------------------------------------
   ## Actual, new poems next:
+  , c( "Painterly Eye", "poem_painterly_eye", 
+       175, 113, "24 Dec 2026", 
+       img_file = "poem_withheld.webp", 
+       excerpt = "[withheld until publication]" )
   , c( "Stupa Gnomon", "poem_stupa_gnomon", 
        144, 104, "18 Nov 2026", 
        img_file = "poem_withheld.webp", 

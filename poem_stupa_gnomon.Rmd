@@ -34,7 +34,7 @@ journal_name = "*Chautauqua Journal*",
 publication_info = "Accepted 18 November 2026, publication expected April 2027.")`
 
 *Notes:* This (Shakespearean) sonnet was inspired by my visits to the `r link_new_tab(url = "https://tmbcc.org/", display_text = "Tibetan Mongolian Buddhist Cultural Center")` in Bloomington, Indiana. 
-In line 12, the word "either" should be pronounced with a long *ee* sound so it alliterates with "eclipsed" (even though I usually pronounce it with a long *i* sound, as in "eye"). 
+In line 12, the word "either" should be pronounced with a long *ee* sound so it alliterates with "eclipsed" (even though I usually pronounce "either" with a long *i* sound, as in "eye"). 
 In line 6, a previous version had the last word as "weird" (instead of "rare") because "weird" better captures what I meant and better rhymes with "hemisphere," but a friend suggested that "weird" felt awkward and forced, so I came up with "rare" instead.
 
 <!-- <p> -->

@@ -975,7 +975,46 @@ and shadows mark the hours getting late
 with solar light eclipsed by either hand.
 I try the righteous path, yet feel bereft
 of all I leave behind me, all that’s left
+)" |> word_syl_count()
 
+
+#---------------------------------------------------------------
+r"(
+Painterly Eye 
+
+Saccade across
+a photograph:
+  pixels speckle
+dark or darker,
+just the dust of flux
+and entropy, but 
+this vignette of rose
+is so voluptuous,
+all corolla of caress,
+allusion to aroma… 
+
+even if I were to try
+to see through a painterly eye
+the ashen grains of grays,
+my desire views the smooth
+of incarnated rose.
+
+Again the camera clicks,
+the shutter headshots 
+a child’s face 
+with highlights 
+on their rose-bud nose, 
+their peach-blossom cheeks,
+their petalled eyelids 
+closed forever, forehead 
+lacerated, desecrated, 
+massacred by war… 
+
+I desperately try
+to look with a painterly eye,
+please give me the sight, 
+between the marks of dark,
+to see the dots of light.
 )" |> word_syl_count()
 
 #---------------------------------------------------------------
