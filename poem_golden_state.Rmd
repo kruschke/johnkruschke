@@ -4,8 +4,8 @@
 <br>
 
 ## Golden State
-<!-- 326 words -->
-<br>
+
+::: {.poem-text}
 
 Dazzling synthetic threads of tangerine orange itched\
 me happy when I was eight years old, my favorite plaid\
@@ -57,6 +57,7 @@ Yet here the winging monarch flies unbidden into\
 mind, every orange flutter a flashbulb memory\
 migrating away, suspending me in a golden state.\
 
+:::
 
 `r end_poem_mark`
 

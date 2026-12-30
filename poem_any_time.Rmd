@@ -4,9 +4,8 @@
 <br>
 
 ## Any Time Spent
-<br>
 
-<!-- 72 words -->
+::: {.poem-text}
 
 Any time spent\
 Not making babies.\
@@ -34,7 +33,9 @@ Or lamenting your fate.\
 
 Any time spent\
 Going on living.\
-Or giving up.\
+Or giving up.
+
+:::
 
 `r end_poem_mark`
 

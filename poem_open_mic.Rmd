@@ -4,8 +4,8 @@
 <br>
 
 ## Open Mic Night
-<br>
-<!-- 117 words -->
+
+::: {.poem-text}
 
 The poet steps up to the mic,\
 looks at us in the audience,\
@@ -38,6 +38,7 @@ to cover my ears completely:\
 
 and now I hear the ocean.\
 
+:::
 
 `r end_poem_mark`
 

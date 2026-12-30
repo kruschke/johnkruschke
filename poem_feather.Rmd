@@ -5,7 +5,8 @@
 
 ## Feather in the Path of a Mower
 
-<br>
+::: {.poem-text}
+
 Rain is coming this afternoon, so this morning\
 I am mowing the unkempt lawn.\
 Pushing the mower into the unruly growth,\
@@ -55,6 +56,8 @@ while scanning ahead\
 for flotsam on the sea of grass,\
 soon to be soaked with rain\
 from the feather-gray clouds swirling overhead.\
+
+:::
 
 `r end_poem_mark`
 

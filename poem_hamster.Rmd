@@ -5,7 +5,8 @@
 
 ## Hamster in Your Head
 
-<br>
+::: {.poem-text}
+
 If you hold this poem\
 in the rain\
 its fur will get soaking wet.\
@@ -29,6 +30,8 @@ in the sawdust\
 of your childhood memories\
 and the shredded paper\
 of your past loves.\
+
+:::
 
 `r end_poem_mark`
 

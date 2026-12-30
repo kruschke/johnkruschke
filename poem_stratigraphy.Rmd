@@ -4,9 +4,9 @@
 <br>
 
 ## Stratigraphy
-<br>
 
-<!-- 50 words -->
+::: {.poem-text}
+
 <center>
 <br>
 <br>
@@ -35,6 +35,8 @@ loss&nbsp;relentless<br>
 <i>scree</i>&nbsp;<i>scree</i>&nbsp;&nbsp;gush&nbsp;and&nbsp;rain&nbsp;words&nbsp;youth&nbsp;in&nbsp;&nbsp;<i>scree</i>&nbsp;<i>scree</i><br>
 <br>
 </center>
+
+:::
 
 `r end_poem_mark`
 

@@ -5,7 +5,9 @@
 
 ## Stupa Gnomon
 
-<br>Withheld until publication.
+::: {.poem-text}
+
+[Withheld until publication.]
 
 <!-- I mark the wheel of Dharma as I walk\ -->
 <!-- and keep the Noble Path within my sight.\ -->
@@ -22,6 +24,7 @@
 <!-- I try the righteous path, yet feel bereft\ -->
 <!-- of all I leave behind me, all that’s left.\ -->
 
+:::
 
 `r end_poem_mark`
 

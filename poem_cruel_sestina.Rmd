@@ -4,7 +4,8 @@
 <br>
 
 ## Cruel Sestina
-<!-- 315 words -->
+
+::: {.poem-text}
 
 <small>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;With appreciation and apologies to Taylor Swift\
@@ -58,6 +59,7 @@ until fever compels that you look in their eyes.\
 "Killing me slow out the window."\
 "Devils roll the dice, angels roll their eyes."\
 
+:::
 
 `r end_poem_mark`
 

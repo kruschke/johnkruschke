@@ -4,7 +4,8 @@
 <br>
 
 ## The Purpose of Time
-<!-- 173 words -->
+
+::: {.poem-text}
 
 <small>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In response to a poem by X. J. Kennedy\
@@ -36,7 +37,7 @@ before the wheel of karma spins around\
 and slaps the future's hand-palm on our brow\
 and time's true purpose suddenly is found.\
 
-
+:::
 
 `r end_poem_mark`
 

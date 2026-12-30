@@ -19,7 +19,8 @@ table td:nth-child(2), table th:nth-child(2) { text-align: left; }
 <br>
 
 ## Stars Fade &vert;&vert; Spots Appear
-<br>
+
+::: {.poem-text}
 
 <table class="center-table" width="530em" /* set width as desired */ >
 
@@ -133,7 +134,7 @@ table td:nth-child(2), table th:nth-child(2) { text-align: left; }
 
 </table>
 
-
+:::
 
 `r end_poem_mark`
 

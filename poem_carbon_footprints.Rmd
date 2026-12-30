@@ -4,8 +4,8 @@
 <br>
 
 ## Carbon Footprints of Unwanted Children
-<!-- 208 words -->
-<br>
+
+::: {.poem-text}
 
 I can't put my finger on it, when did it\
 change? I would ride my bike miles from\
@@ -38,6 +38,8 @@ Look up and hear the bluebird sing his\
 ancient Navajo song, *"Get up, my*\
 *grandchild, it is dawn!"* Reminding me that\
 I belong.\
+
+:::
 
 `r end_poem_mark`
 

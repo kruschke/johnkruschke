@@ -5,7 +5,9 @@
 
 ## Painterly Eye
 
-<br>Withheld until publication.
+::: {.poem-text}
+
+[Withheld until publication.]
 
 <!-- Saccade across\ -->
 <!-- a photograph:\ -->
@@ -40,6 +42,8 @@
 <!-- please give me the sight,\ -->
 <!-- between the marks of dark,\ -->
 <!-- to see the dots of light.\ -->
+
+:::
 
 `r end_poem_mark`
 

@@ -4,12 +4,14 @@
 <br>
 
 ## Magnifying Glass (haiku)
-<br>
 
-<!-- 9  words -->
+::: {.poem-text}
+
 Magnifying glass\
 enlarges every detail.\
-I am smaller now.\
+I am smaller now.
+
+:::
 
 `r end_poem_mark`
 

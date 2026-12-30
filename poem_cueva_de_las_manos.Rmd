@@ -4,9 +4,8 @@
 <br>
 
 ## Cueva de las Manos
-<br>
 
-<!-- 212 words -->
+::: {.poem-text}
 
 Shadowy menageries of rabbits,\
 birds and bees, of urges and bad habits,\
@@ -40,6 +39,8 @@ paints a canvas with reverse silhouette\
 that twenty thousand years will not forget,\
 so now we may hold our own hands with care\
 one lover's-hand thickness away from theirs.\
+
+:::
 
 `r end_poem_mark`
 

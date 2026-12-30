@@ -4,8 +4,8 @@
 <br>
 
 ## At the Window
-<!-- 138 words -->
-<br>
+
+::: {.poem-text}
 
 I pray to the Invisible:\
 
@@ -38,6 +38,8 @@ it will grow known\
 that they reside within\
 the mercy of your windowed house\
 and they should not throw stones.\
+
+:::
 
 `r end_poem_mark`
 

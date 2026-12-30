@@ -4,8 +4,8 @@
 <br>
 
 ## Were It Not for the Firefly
-<br>
-<!-- 129 words -->
+
+::: {.poem-text}
 
 Summer's hot and summer's humid:\
 Summer's trifling, endless, stupid.\
@@ -37,6 +37,8 @@ But wait... retreat.\
 in quiet night, in starlit sky,\
 with summer's Milky Way aglow ---\
 still winks of wonders yet to know.\
+
+:::
 
 `r end_poem_mark`
 

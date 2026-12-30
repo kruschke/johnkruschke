@@ -5,7 +5,7 @@
 
 ## A Way of Waving &vert;&vert; Wavering Away
 
-<br>
+::: {.poem-text}
 
 <html>
 
@@ -195,6 +195,8 @@ table td:nth-child(2), table th:nth-child(2) { text-align: left; }
 
 </body>
 </html>
+
+:::
 
 `r end_poem_mark`
 

@@ -5,9 +5,10 @@
 
 ## Eclipse and Corona
 
-<br>Withheld until publication.
+::: {.poem-text}
 
-<!-- <br> -->
+[Withheld until publication.]
+
 <!-- Here in this Mexican cantina,\ -->
 <!-- tortilla chips hide a bottle of cerveza,\ -->
 <!-- only its crown emblem peeking out.\ -->
@@ -39,6 +40,8 @@
 <!-- riven & anguished that we might end...\ -->
 <!-- but this time I know, I will never again stand\ -->
 <!-- in your path of totality.\ -->
+
+:::
 
 `r end_poem_mark`
 

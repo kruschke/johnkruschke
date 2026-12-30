@@ -4,9 +4,8 @@
 <br>
 
 ## Honor Among Sleeves
-<br>
 
-<!-- 264 words -->
+::: {.poem-text}
 
 All these sleeves are overwhelming. How can\
 a person choose the less bad hole to dig,\
@@ -44,6 +43,8 @@ and if I close my eyes, imagining\
 to kiss you in the dark, I agonize\
 wanting all of you at once: beginning\
 anywhere is such injustice, a lie.\
+
+:::
 
 `r end_poem_mark`
 

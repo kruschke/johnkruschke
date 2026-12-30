@@ -5,10 +5,8 @@
 
 ## Fish Ladder &vert;&vert; Going Home
 
-<!-- <br> -->
-<!-- Withheld until publication. -->
 
-<br>
+::: {.poem-text}
 
 <html>
 
@@ -88,6 +86,8 @@ table td:nth-child(2), table th:nth-child(2) { text-align: left; }
 
 </body>
 </html>
+
+:::
 
 `r end_poem_mark`
 

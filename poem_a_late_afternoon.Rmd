@@ -4,8 +4,8 @@
 <br>
 
 ## A Late Afternoon Lying on My Back
-<!-- 131 words -->
-<br>
+
+::: {.poem-text}
 
 I want to believe\
 the curtain blocking out the day\
@@ -31,7 +31,9 @@ The floaters in my vitreous eyes\
 are not the sea birds hovering in time.\
 
 The vacant half of mattress at my side\
-is not your towel waiting while you swim.\
+is not your towel waiting while you swim.
+
+:::
 
 `r end_poem_mark`
 

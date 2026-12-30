@@ -4,8 +4,8 @@
 <br>
 
 ## The Sun Shines Fluidly on Every House
-<!-- 170 words -->
-<br>
+
+::: {.poem-text}
 
 The sun shines fluidly on every house,\
 spilling over the sheep and cattle\
@@ -35,6 +35,8 @@ and the bull converted to ram\
 and the brothers came out as fishes\
 and the centaur dressed as a sea-goat\
 and the boy became a girl.\
+
+:::
 
 `r end_poem_mark`
 

@@ -4,10 +4,8 @@
 <br>
 
 ## Under Their Sink
-<br>
-<!-- 168 words -->
 
-<!-- [Withheld until two months after publication; see poem at link below.] -->
+::: {.poem-text}
 
 Underneath their kitchen sink, the shiny\
 red cylinder stands vigilant, ready\
@@ -38,6 +36,8 @@ of growing up to become an artist,\
 musician, astronaut, or novelist.\
 When grown, their recompense will be to think\
 of the extinguisher under their sink.\
+
+:::
 
 `r end_poem_mark`
 

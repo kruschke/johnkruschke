@@ -4,8 +4,8 @@
 <br>
 
 ## In Retirement Sunlight Falls / Blackbirds Hang
-<!-- 310 words -->
-<br>
+
+::: {.poem-text}
 
 <b><i>I.</i></b>\
 
@@ -93,6 +93,7 @@ of our dogs\
 or cats\
 or lovers.\
 
+:::
 
 `r end_poem_mark`
 

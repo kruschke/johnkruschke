@@ -4,9 +4,8 @@
 <br>
 
 ## The Power of Poetry for Climate Change
-<br>
 
-<!-- 51 words -->
+::: {.poem-text}
 
 When you consider\
 the carbon footprint\
@@ -24,6 +23,7 @@ because the depth of its impact\
 is how much\
 it made the oceans rise.\
 
+:::
 
 `r end_poem_mark`
 

@@ -4,8 +4,8 @@
 <br>
 
 ## Bookmarks and Headstones
-<br>
-<!-- 123 words -->
+
+::: {.poem-text}
 
 My shelves lift volumes covered soft and hard,\
 a thousand books I've given brief regard.\
@@ -27,6 +27,8 @@ some short, but all denoting interrupt-\
 ted narratives of people who have upped\
 and stuck a headstone where life was leading,\
 and where visitors may resume reading.\
+
+:::
 
 `r end_poem_mark`
 
