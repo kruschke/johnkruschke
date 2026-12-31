@@ -23,12 +23,17 @@ the chapters commence with a stanza of elegant and insightful verse composed by 
 <sup>3</sup> tetrameter [noun]: A line of verse containing four metrical feet. Not to be confused with a quadraped, which has four feet, but is averse to lines.
 </blockquote>
 
+
 **Ch 1. What's in this book (read this first!)**
+
+::: {.poem-text}
 
 Oh honey I'm searching for love that is true,\
 But driving through fog is so dang hard to do.\
 Please paint me a line on the road to your heart,\
 I'll rev up my pick up and get a clean start.
+
+:::
 
 <small>
 
@@ -39,10 +44,14 @@ This chapter provides a road map to the book, which hopes to have you fall in lo
 
 **Ch 2. Introduction: Credibility, Models, and Parameters**
 
+::: {.poem-text}
+
 I just want someone who I can believe in,\
 Someone at home who will not leave me grievin'.\
 Show me a sign that you'll always be true,\
 and I'll be your model of faith and virtue.
+
+:::
 
 <small>
 
@@ -53,10 +62,14 @@ This chapter introduces ideas of mathematical models, credibility of parameter v
 
 **Ch. 3. The R Programming Language**
 
+::: {.poem-text}
+
 You said, dear Descartes, that "je pense, donc je suis,"\
 Deriving existence from uncertainty.\
 Now, you are gone, and we say, "au revoir,"\
 Doubtless we think, Ren&eacute;, therefore we R.
+
+:::
 
 <small>
 
@@ -67,10 +80,14 @@ This chapter introduces the programming language R. The poem provides motivation
 
 **Ch. 4. What Is This Stuff Called Probability?**
 
+::: {.poem-text}
+
 Oh darlin' you change from one day to the next,\
 I'm feelin' deranged and just plain ol' perplexed.\
 I've learned to put up with your raves and your rants:\
 The mean I can handle but not variance.
+
+:::
 
 <small>
 
@@ -81,10 +98,14 @@ This chapter discusses ideas of probability distributions. Among those ideas are
 
 **Ch. 5. Bayes' Rule**
 
+::: {.poem-text}
+
 I'll love you forever in every respect\
 (I'll marginalize all your glaring defects)\
 But if you could change some to be more like me\
 I'd love you today unconditionally.
+
+:::
 
 <small>
 
@@ -95,10 +116,14 @@ This chapter is about Bayes' rule, which shows how marginal probabilities relate
 
 **Ch. 6. Estimating a Binomial Probability**
 
+::: {.poem-text}
+
 I built up my courage to ask her to dance\
 By drinking too much before taking the chance.\
 I fell on my butt when she said see ya later;\
 Less priors might make my posterior beta.
+
+:::
 
 <small>
 
@@ -109,10 +134,14 @@ This chapter is about using the beta distribution as a prior distribution for th
 
 **Ch. 7. Markov Chain Monte Carlo**
 
+::: {.poem-text}
+
 You furtive posterior: coy distribution.\
 Alluring, curvaceous, evading solution.\
 Although I can see what you hint at is ample,\
 I'll settle for one representative sample.
+
+:::
 
 <small>
 
@@ -123,10 +152,14 @@ This chapter is about methods for approximating a posterior distribution by coll
 
 **Ch. 8. JAGS**
 
+::: {.poem-text}
+
 I'm hurtin' from all these rejected proposals;\
 My feelings, like peelings, down garbage disposals.\
 S'pose you should go your way and I should go mine,\
 We'll both be accepted somewhere down the line.
+
+:::
 
 <small>
 
@@ -137,10 +170,14 @@ This chapter is about the software package "JAGS," which stands for Just Another
 
 **Ch. 15: The Generalized Linear Model**
 
+::: {.poem-text}
+
 Straight and proportionate, deep in your core\
 All is orthogonal, ceiling to floor.\
 But on the outside the vines creep and twist\
 'round all the parapets shrouded in mist.
+
+:::
 
 <small>
 
@@ -151,10 +188,14 @@ The poem is a metaphorical description of the generalized linear model (GLM). Th
 
 **Ch. 19: Metric Predicted Variable with One Nominal Predictor**
 
+::: {.poem-text}
+
 Put umpteen people in two groups at random.\
 Social dynamics make changes in tandem:\
 Members within groups will quickly conform;\
 Difference between groups will soon be the norm.
+
+:::
 
 <small>
 
@@ -165,10 +206,14 @@ The models in this chapter are analogous to traditional analysis of variance (AN
 
 **Ch. 21: Dichotomous Predicted Variable**
 
+::: {.poem-text}
+
 Fortune and Favor make fickle decrees, it's\
 Heads or it's tails with no middle degrees.\
 Flippant commandments decreed by law gods, have\
 Reasons so rare they have minus log odds.
+
+:::
 
 <small>
 
@@ -179,10 +224,14 @@ This chapter is about logistic regression, and one of the concepts is called "lo
 
 **Ch. 23: Ordinal Predicted Variable**
 
+::: {.poem-text}
+
 The winner is first, and that's all that he knows, whether\
 Won by a mile or won by a nose. But\
 Second recalls every inch of that distance, in\
 Vivid detail and with haunting persistence.
+
+:::
 
 <small>
 
@@ -193,10 +242,14 @@ This chapter is about modeling ordinal data. The poem emphasizes the emotional d
 
 **Ch. 25: Tools in the Trunk**
 
+::: {.poem-text}
+
 She changes her hair, and he changes his style,\
 She paints on her face, and he wears a fake smile,\
 She shrink wraps her head, and he stretches the truth,\
 But they'll always be stuck with their done wasted youth.
+
+:::
 
 <small>
 
