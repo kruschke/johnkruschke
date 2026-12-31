@@ -39,11 +39,14 @@
     font-family: Georgia, "Times New Roman", serif;
     font-size: 16px;
     line-height: 1.6;
-    /* max-width: 650px; */
-    /* margin: 30px auto; */
     padding-top: 10px;
     padding-left: 15px;
-    /* color: red; */
+    width: 65ch; /* 600px; */
+    box-sizing: border-box;
+    overflow-x: auto;
   }
+  .poem-text > p { /* `> p` so doesn't mess with table formatted poems */
+    white-space: nowrap;
+  }  
 
 </style>
