@@ -1,5 +1,35 @@
 library(magick)
 
+
+#===============================================================================
+# This section takes specified jpg file names and creates webp copies of those
+# files.
+
+files <- c("Kruschke_head_shot_19_05_2025_33pct.JPG", 
+           "Last_Sunday_Poetry_Aug_31_2025.jpg")
+
+for (f in files) {
+  webp_file <- sub("\\.(jpg|png)$", ".webp", f,
+                   ignore.case = TRUE)
+  if (!file.exists(webp_file)) {
+    image_read(f) |>
+      image_write(
+        path = webp_file,
+        format = "webp",
+        quality = 80
+      )
+    cat("Converted:", f, "\n")
+  } else {
+    cat("Skipped (WebP already exists):", webp_file, "\n")
+  }
+}
+
+#===============================================================================
+# CAREFUL! Dear future me: Don't run the code below without being sure you know
+# what it does and you definitely want to do it! I have changed the folder
+# structure since composing this code, so it might not work, or might yield
+# unintended outcomes.
+
 # # Find all PNG files starting with "poem_" and ending with ".png"
 # png_files <- list.files(
 #   # path = input_dir, 
@@ -18,7 +48,6 @@ png_files <- list.files(
   ignore.case = TRUE,
   full.names = TRUE
 )
-
 
 # Loop through each image file:
 for (file_path in png_files) {
@@ -55,4 +84,3 @@ for (file_path in png_files) {
   rm(img, img_small)
   gc(verbose = FALSE)
 }
-

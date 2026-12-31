@@ -52,7 +52,7 @@ An **interview** with the *Indiana Daily Student* newspaper: `r link_new_tab( "p
 <!-- https://www.idsnews.com/article/2025/08/conversation-with-retired-indiana-university-professor-turned-poet-john-kruschke -->
 
 A view from the microphone (photo below), as a featured reader at Last Sunday Poetry, Writers Guild at Bloomington, August 31, 2025, in Morgenstern's Bookstore. 
-<img src="Last_Sunday_Poetry_Aug_31_2025.jpg" alt="Image of audience at Last Sunday Poetry reading." style="width:100%;height:auto;"> 
+<img src="Last_Sunday_Poetry_Aug_31_2025.webp" alt="Image of audience at Last Sunday Poetry reading." style="width:100%;height:auto;"> 
 
 ### A few of my favorite poems by others {#sec-poems_by_others}
 
